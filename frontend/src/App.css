@@ -1,0 +1,36 @@
+/* ✅ Ads Ticker Styles */
+
+.ticker-container {
+  overflow: hidden;
+  white-space: nowrap;
+  background: black;
+  color: white;
+  padding: 10px 0;
+}
+
+.ticker-track {
+  display: inline-block;
+  animation: scroll 15s linear infinite;
+}
+
+.ticker-item {
+  display: inline-block;
+  margin: 0 40px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* ✅ Hover effect (no &) */
+.ticker-item:hover {
+  color: yellow;
+}
+
+/* ✅ Animation */
+@keyframes scroll {
+  from {
+    transform: translateX(0%);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
